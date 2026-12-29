@@ -91,6 +91,8 @@ será preservada em `site/data/history/`. Revise os resultados antes de publicar
 npm test
 ```
 
+Confira também o [roteiro manual de navegação por teclado](docs/TECLADO.md).
+
 ## Como contribuir
 
 Há trabalho útil para diferentes experiências:
